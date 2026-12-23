@@ -14,7 +14,7 @@
       "description": "Every word in JMdict, including rare and old ones",
       "attribution": "JMdict & KANJIDIC2 © EDRDG (CC BY-SA 4.0)",
       "license": "JMdict and KANJIDIC2 (c) EDRDG, CC BY-SA 4.0, https://www.edrdg.org/edrdg/licence.html",
-      "url": "https://github.com/DaveYouOkay/dcatreader-dictionaries/releases/download/2026-12-23-1/ja-en-full.db.gz",
+      "url": "https://github.com/DaveYouOkay/dcatreader-dictionaries/releases/download/2026-12-23-2/ja-en-full.db.gz",
       "sha256": "8110e31afaa4afafa895551729f0253c7d5c26caae72f1330b9854d3838797d5",
       "download_bytes": 16952715,
       "installed_bytes": 52387840
@@ -31,7 +31,7 @@
       "description": "The words you meet most often. Much smaller",
       "attribution": "JMdict & KANJIDIC2 © EDRDG (CC BY-SA 4.0)",
       "license": "JMdict and KANJIDIC2 (c) EDRDG, CC BY-SA 4.0, https://www.edrdg.org/edrdg/licence.html",
-      "url": "https://github.com/DaveYouOkay/dcatreader-dictionaries/releases/download/2026-12-23-1/ja-en-common.db.gz",
+      "url": "https://github.com/DaveYouOkay/dcatreader-dictionaries/releases/download/2026-12-23-2/ja-en-common.db.gz",
       "sha256": "78d1be932d7feead75c5174d917cb2fb4c111bbc61e971e9624aa08dbdd72639",
       "download_bytes": 2923166,
       "installed_bytes": 9158656
