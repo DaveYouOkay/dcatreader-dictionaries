@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "models": [
+    {
+      "format": 1,
+      "id": "ja-manga",
+      "name": "Manga text recognition",
+      "version": "2026-12-22",
+      "attribution": "manga-ocr-charspot-small by muscgab (Apache-2.0), stored in 8 bits",
+      "description": "Japanese. Reads vertical text, handwriting and whole speech bubbles much better than the built-in one",
+      "url": "https://github.com/DaveYouOkay/dcatreader-dictionaries/releases/download/text-recognition-2026-12-22/ja-manga.zip",
+      "sha256": "fe02c49f0439b97e8df23aef3df78141ab64ebe443f24d4f434c4f5cd515bdcd",
+      "bytes": 10015445
+    }
+  ]
+}

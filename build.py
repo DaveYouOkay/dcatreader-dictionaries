@@ -26,7 +26,7 @@ import dictfile
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_FORMAT = 1
-REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "DaveYouOkay/dcat-dictionaries")
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "DaveYouOkay/dcatreader-dictionaries")
 RECIPE_KEYS = (*dictfile.META, "description", "check", "source")
 # A dictionary that loses more of its words than this since the last release is a broken build.
 MAX_LOSS = 0.1
