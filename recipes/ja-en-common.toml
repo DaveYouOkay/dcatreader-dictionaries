@@ -1,0 +1,16 @@
+name = "Japanese → English, Common words"
+description = "The words you meet most often. Much smaller"
+source_lang = "ja"
+target_lang = "en"
+attribution = "JMdict & KANJIDIC2 © EDRDG (CC BY-SA 4.0)"
+license = "JMdict and KANJIDIC2 (c) EDRDG, CC BY-SA 4.0, https://www.edrdg.org/edrdg/licence.html"
+
+[source]
+converter = "jmdict"
+max_rank = 100  # words JMdict marks as common
+
+# Words the finished dictionary must have, each with one of its meanings.
+[check]
+"食べる" = "to eat"
+"本" = "book"
+"日本" = "Japan"

@@ -1,0 +1,15 @@
+name = "Japanese → English, Full"
+description = "Every word in JMdict, including rare and old ones"
+source_lang = "ja"
+target_lang = "en"
+attribution = "JMdict & KANJIDIC2 © EDRDG (CC BY-SA 4.0)"
+license = "JMdict and KANJIDIC2 (c) EDRDG, CC BY-SA 4.0, https://www.edrdg.org/edrdg/licence.html"
+
+[source]
+converter = "jmdict"
+
+# Words the finished dictionary must have, each with one of its meanings.
+[check]
+"食べる" = "to eat"
+"本" = "book"
+"日本" = "Japan"
